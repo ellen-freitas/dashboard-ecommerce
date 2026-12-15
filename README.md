@@ -44,9 +44,5 @@ dashboard-ecommerce/
 </p>
 
 ---
-
-
-
-- Este projeto foi desenvolvido com base no conteúdo de **Letícia Smirele**.
 - Material de referência:https://www.youtube.com/watch?v=XRA5vd8_mhQ
 
