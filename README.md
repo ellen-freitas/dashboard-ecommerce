@@ -44,5 +44,5 @@ dashboard-ecommerce/
 </p>
 
 ---
-- Material de referência:https://www.youtube.com/watch?v=XRA5vd8_mhQ
+- Material de referência: https://www.youtube.com/watch?v=XRA5vd8_mhQ
 
