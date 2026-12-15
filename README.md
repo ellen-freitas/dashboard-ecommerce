@@ -36,6 +36,17 @@ dashboard-ecommerce/
 </p>
 
 ---
+
+<p align="center">
+
+<img width="1917" height="990" alt="Captura de tela 2026-12-15 144906" src="https://github.com/user-attachments/assets/0d9ddb30-a493-42f6-9136-d04ab452a0dc" />
+
+</p>
+
+---
+
+
+
 - Este projeto foi desenvolvido com base no conteúdo de **Letícia Smirele**.
 - Material de referência:https://www.youtube.com/watch?v=XRA5vd8_mhQ
 
