@@ -1,23 +1,8 @@
-# 📊 Dashboard E-commerce | Power BI
+# 🎲 Dashboard E-commerce | Power BI
 
 Painel analítico desenvolvido em Power BI para acompanhamento dos principais indicadores de performance de um e-commerce, com foco em faturamento, volume de vendas e desempenho por categoria e canal.
 
 ---
-
-## 🎯 Contexto e Objetivo
-
-O projeto tem como objetivo monitorar a evolução das vendas ao longo do tempo e identificar as categorias, os produtos e os canais com maior contribuição para o faturamento, apoiando a tomada de decisão comercial com base em dados.
-
-## 📈 Indicadores Principais
-
-| Indicador | Resultado |
-|---|---|
-| Faturamento total | R$ 4.573.313,40 |
-| Itens vendidos | 29.813 |
-| Pedidos | 9.932 |
-| Produtos | 15 |
-| Período analisado | 01/01/2020 a 30/12/2020 |
-
 ## 🔍 Análises Disponíveis
 
 - **Evolução do faturamento:** acompanhamento mensal das vendas, de janeiro a dezembro
@@ -49,3 +34,8 @@ dashboard-ecommerce/
 
 
 </p>
+
+---
+- Este projeto foi desenvolvido com base no conteúdo de **Letícia Smirele**.
+- Material de referência:https://www.youtube.com/watch?v=XRA5vd8_mhQ
+
